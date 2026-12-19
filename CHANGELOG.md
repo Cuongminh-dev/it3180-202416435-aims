@@ -8,6 +8,14 @@ Dự án sử dụng Semantic Versioning.
 
 ## [Unreleased]
 
+### Added
+
+- Bổ sung phương thức Cart.sort_by_title() để sắp xếp
+  DVD theo tên từ A đến Z.
+- Bổ sung phương thức Cart.sort_by_cost() để sắp xếp
+  DVD theo giá tăng dần.
+- Bổ sung 2 Unit Test kiểm tra chức năng sắp xếp.
+
 ## [1.0.0] - 2026-12-19
 
 ### Added
