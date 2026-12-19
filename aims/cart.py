@@ -33,5 +33,10 @@ class Cart:
         for index, dvd in enumerate(self.items, start=1):
             print(f"{index}. {dvd.title} - {dvd.cost:.2f} $")
     def total_cost_with_discount(self, percent):
+        if percent < 0 or percent > 100:
+            raise ValueError(
+                "Discount must be between 0 and 100"
+            )
+
         total = self.total_cost()
-        return total * percent / 100
+        return total * (100 - percent) / 100
