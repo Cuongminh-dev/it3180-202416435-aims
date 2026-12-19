@@ -21,6 +21,16 @@ Dự án sử dụng Semantic Versioning.
 - Bổ sung 2 Unit Test cho chức năng sắp xếp.
 - Bổ sung 3 Unit Test cho chức năng tìm kiếm theo thể loại.
 
+## [1.0.1] - 2026-12-19
+
+### Fixed
+
+- Sửa lỗi tìm kiếm DVD theo tên phân biệt
+  chữ hoa và chữ thường (#21).
+- Chuẩn hóa từ khóa và tiêu đề DVD trước khi tìm kiếm.
+- Bổ sung Unit Test kiểm tra chức năng tìm kiếm
+  không phân biệt chữ hoa và chữ thường.
+
 ## [1.0.0] - 2026-12-19
 
 ### Added
