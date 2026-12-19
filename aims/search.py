@@ -7,4 +7,8 @@ def search_by_category(dvds, category):
 
 
 def search_by_title(dvds, keyword):
-    return [dvd for dvd in dvds if keyword in dvd.title]
+    """Tìm kiếm DVD theo tên không phân biệt hoa thường."""
+    return [
+        dvd for dvd in dvds
+        if keyword.lower() in dvd.title.lower()
+    ]
