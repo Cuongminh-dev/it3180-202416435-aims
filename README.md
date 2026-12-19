@@ -13,3 +13,7 @@ với Git và GitHub.
 
 AIMS-mini là ứng dụng quản lý giỏ hàng DVD
 được xây dựng bằng Python.
+
+## Yêu cầu môi trường
+
+- Python >= 3.10
