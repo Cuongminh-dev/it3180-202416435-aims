@@ -8,7 +8,7 @@ Dự án sử dụng Semantic Versioning.
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-12-19
+## [1.0.1] - 2026-12-19
 
 ### Added
 
@@ -31,12 +31,11 @@ Dự án sử dụng Semantic Versioning.
 
 ### Fixed
 
-- Sửa lỗi giỏ hàng cho phép thêm DVD thứ 21
-  trong khi giới hạn tối đa là 20 (#8, #9).
-- Sửa lỗi tính sai tổng tiền sau khi giảm giá (#10).
-- Kiểm tra phần trăm giảm giá hợp lệ từ 0 đến 100.
-- Phát sinh ValueError khi phần trăm giảm giá
-  nằm ngoài phạm vi cho phép.
+- Sửa lỗi tìm kiếm DVD theo tên có phân biệt
+  chữ hoa và chữ thường (#21).
+- Chuẩn hóa từ khóa và tiêu đề DVD trước khi tìm kiếm.
+- Bổ sung Unit Test kiểm tra chức năng tìm kiếm
+  không phân biệt chữ hoa và chữ thường.
 
 ### Removed
 
