@@ -15,6 +15,9 @@ Dự án sử dụng Semantic Versioning.
 - Bổ sung phương thức Cart.sort_by_cost() để sắp xếp
   DVD theo giá tăng dần.
 - Bổ sung 2 Unit Test kiểm tra chức năng sắp xếp.
+- Bổ sung phương thức search_by_category() để tìm kiếm
+  DVD theo thể loại, không phân biệt chữ hoa và chữ thường.
+- Bổ sung 3 Unit Test kiểm tra chức năng tìm kiếm theo thể loại.
 
 ## [1.0.0] - 2026-12-19
 
