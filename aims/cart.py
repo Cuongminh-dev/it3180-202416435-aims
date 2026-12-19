@@ -40,3 +40,10 @@ class Cart:
 
         total = self.total_cost()
         return total * (100 - percent) / 100
+    def sort_by_title(self):
+        """Sắp xếp DVD theo tên từ A đến Z."""
+        self.items.sort(key=lambda dvd: dvd.title.lower())
+
+    def sort_by_cost(self):
+        """Sắp xếp DVD theo giá tăng dần."""
+        self.items.sort(key=lambda dvd: dvd.cost)
